@@ -1,0 +1,21 @@
+# Sorties de rapports
+*.html
+
+# Journaux
+*.log
+
+# Dossiers de modules telecharges
+Modules/
+
+# Artefacts de test Pester
+testResults.xml
+TestResults/
+
+# Secrets et configuration locale
+*.secret
+*.cred
+secrets.psd1
+
+# Fichiers systeme
+Thumbs.db
+.DS_Store
